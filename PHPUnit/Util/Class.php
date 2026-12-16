@@ -320,9 +320,7 @@ class PHPUnit_Util_Class
             if (!$attribute || $attribute->isPublic()) {
                 return $object->$attributeName;
             }
-            $attribute->setAccessible(TRUE);
             $value = $attribute->getValue($object);
-            $attribute->setAccessible(FALSE);
 
             return $value;
         }

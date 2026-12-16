@@ -65,7 +65,7 @@ class PHPUnit_Framework_Error extends Exception
      * @param  integer    $line
      * @param  Exception  $previous
      */
-    public function __construct($message, $code, $file, $line, Exception $previous = NULL)
+    public function __construct($message, $code, $file, $line, ?Exception $previous = NULL)
     {
         parent::__construct($message, $code, $previous);
 
