@@ -159,7 +159,7 @@ abstract class PHPUnit_Util_PHP
      * @return array|null
      * @throws PHPUnit_Framework_Exception
      */
-    public function runJob($job, PHPUnit_Framework_Test $test = NULL, PHPUnit_Framework_TestResult $result = NULL)
+    public function runJob($job, ?PHPUnit_Framework_Test $test = NULL, ?PHPUnit_Framework_TestResult $result = NULL)
     {
         $process = proc_open(
           $this->getPhpBinary(),

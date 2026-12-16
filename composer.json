@@ -24,7 +24,7 @@
         "irc": "irc://irc.freenode.net/phpunit"
     },
     "require": {
-        "php": ">=5.3.3",
+        "php": ">=8.1",
         "phpunit/php-code-coverage": "~1.2",
         "phpunit/php-timer": "1.0.7",
         "symfony/yaml": "~2.0",

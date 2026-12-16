@@ -313,7 +313,6 @@ class PHPUnit_Util_GlobalState
 
                         if (!isset($blacklist[$declaredClasses[$i]]) ||
                            !in_array($name, $blacklist[$declaredClasses[$i]])) {
-                            $attribute->setAccessible(TRUE);
                             $value = $attribute->getValue();
 
                             if (!$value instanceof Closure) {
@@ -335,7 +334,6 @@ class PHPUnit_Util_GlobalState
         foreach (self::$staticAttributes as $className => $staticAttributes) {
             foreach ($staticAttributes as $name => $value) {
                 $reflector = new ReflectionProperty($className, $name);
-                $reflector->setAccessible(TRUE);
                 $reflector->setValue(unserialize($value));
             }
         }
